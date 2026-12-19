@@ -1,0 +1,424 @@
+{
+  "generated_at": "2026-12-13T14:20:20.535238+00:00",
+  "source": "CoinGecko API /onchain/pools/megafilter (Analyst)",
+  "definition_real_liquidity": "reserve_in_usd>=1000 AND h24_volume_usd>=100 AND tx_count_24h>=5",
+  "launchpads": [
+    {
+      "id": "pump-fun",
+      "name": "Pump.fun",
+      "cohorts": {
+        "0": {
+          "total": 46424,
+          "reserve_10000": 191,
+          "real_liquidity": 16536
+        },
+        "1": {
+          "total": 45381,
+          "reserve_10000": 256,
+          "real_liquidity": 857
+        },
+        "2": {
+          "total": 42330,
+          "reserve_10000": 232,
+          "real_liquidity": 214
+        },
+        "3": {
+          "total": 39406,
+          "reserve_10000": 217,
+          "real_liquidity": 110
+        },
+        "4": {
+          "total": 44981,
+          "reserve_10000": 229,
+          "real_liquidity": 71
+        },
+        "5": {
+          "total": 39062,
+          "reserve_10000": 207,
+          "real_liquidity": 70
+        },
+        "6": {
+          "total": 38558,
+          "reserve_10000": 160,
+          "real_liquidity": 59
+        },
+        "7": {
+          "total": 5001,
+          "reserve_10000": 52,
+          "real_liquidity": 43
+        },
+        "14": {
+          "total": 504,
+          "reserve_10000": 3,
+          "real_liquidity": 19
+        },
+        "30": {
+          "total": 309,
+          "reserve_10000": 20,
+          "real_liquidity": 20
+        }
+      },
+      "top_survivors_7d": [
+        {
+          "name": "SUPERNOVA / AMC",
+          "pool": "3MkZZ3EYZHffqHe4VrWqbUNipdPm4U56w37doTH5NFeF",
+          "reserve_usd": 9301.1008,
+          "volume_h24_usd": 3850.8759047193,
+          "created_at": "2026-12-05T22:36:27Z",
+          "token": "5gj2M3eEP9V9RNg1mBeErsm7so38S4shJ6ArKG1Ladfp"
+        },
+        {
+          "name": "SONIC / AMC",
+          "pool": "21cU4oM2ECyCoP5wpRvsHDp7nEsjzaPkm4wZUUL5iTeJ",
+          "reserve_usd": 6732.0501,
+          "volume_h24_usd": 790.6463926121,
+          "created_at": "2026-12-06T08:39:30Z",
+          "token": "BXcfcPorE5wPxcaALcg1auBr7PNdBLBmZ2895FoQTK7w"
+        },
+        {
+          "name": "TURTLES / WBTC",
+          "pool": "5ztXkgpWSWebvaxx2pmr33QU52oXPbtfQE81G13PukkU",
+          "reserve_usd": 4598.3125,
+          "volume_h24_usd": 5285.5769607774,
+          "created_at": "2026-12-05T18:15:53Z",
+          "token": "831YbhYXTWL8veHVeFqzcaQzKMviVEuHrfXACwjNETCH"
+        },
+        {
+          "name": "RIPBIDEN / SOL",
+          "pool": "2z6E2AkDg2NwEAZ1CQCyv1uzKdzyHEriGo7kgipiQLyM",
+          "reserve_usd": 3693.9681,
+          "volume_h24_usd": 1210.0978909486,
+          "created_at": "2026-12-05T17:09:22Z",
+          "token": "34sj68B5ZheVuL33HWGjF2ynZcLexPvhsL9TFi1spump"
+        },
+        {
+          "name": "HOHOHO / WBTC",
+          "pool": "5oNNeAhEcpGd9P4BmmRrNEdgS3AS2H89XEcRrhuX46Up",
+          "reserve_usd": 3531.3259,
+          "volume_h24_usd": 51817.1571767911,
+          "created_at": "2026-12-06T01:21:32Z",
+          "token": "HXApoK3VQgXgBmWiY4nF3drCpH9zBKoPnzuXLhCPvjfz"
+        },
+        {
+          "name": "OWL / SOL",
+          "pool": "B3bprGASUW7MG3LJ6yy2ikkbh4iEPq2GpNkteGyVDMsi",
+          "reserve_usd": 3335.106,
+          "volume_h24_usd": 1199.9642090313,
+          "created_at": "2026-12-06T01:37:58Z",
+          "token": "3nu6z3sDKi5CRaYnGEtFkBxJfhCNQGHFfBKsVpytpump"
+        },
+        {
+          "name": "DOOM / SOL",
+          "pool": "83piG7DuJtdLBBC1TcP5LrShPkaJLqmh8FmqSe633XN",
+          "reserve_usd": 3308.6006,
+          "volume_h24_usd": 227.6178285614,
+          "created_at": "2026-12-05T21:24:09Z",
+          "token": "2qEmNkCPamvwPZmiSoUviWe1uuvZNeyQUVzDPueAwXUu"
+        },
+        {
+          "name": "GHOULITH / FOLD",
+          "pool": "8GJde3JFZ5vex1wSQ8mz3CbpgYtHez7JZ9Sz5b9QRvMa",
+          "reserve_usd": 3032.3874,
+          "volume_h24_usd": 1244.7638496405,
+          "created_at": "2026-12-06T12:29:12Z",
+          "token": "BYPmoYrbhxqBemUUZwDwMSEjiHfN2zmKbEW6zzEwpump"
+        }
+      ]
+    },
+    {
+      "id": "letsbonk-fun",
+      "name": "LetsBonk.fun",
+      "cohorts": {
+        "0": {
+          "total": 8,
+          "reserve_10000": 0,
+          "real_liquidity": 6
+        },
+        "1": {
+          "total": 28,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "2": {
+          "total": 42,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "3": {
+          "total": 34,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "4": {
+          "total": 41,
+          "reserve_10000": 0,
+          "real_liquidity": 1
+        },
+        "5": {
+          "total": 58,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "6": {
+          "total": 33,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "7": {
+          "total": 1,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "14": {
+          "total": 1,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "30": {
+          "total": 0,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        }
+      },
+      "top_survivors_7d": []
+    },
+    {
+      "id": "raydium-launchlab",
+      "name": "Raydium LaunchLab",
+      "cohorts": {
+        "0": {
+          "total": 564,
+          "reserve_10000": 7,
+          "real_liquidity": 265
+        },
+        "1": {
+          "total": 595,
+          "reserve_10000": 4,
+          "real_liquidity": 13
+        },
+        "2": {
+          "total": 507,
+          "reserve_10000": 4,
+          "real_liquidity": 4
+        },
+        "3": {
+          "total": 446,
+          "reserve_10000": 12,
+          "real_liquidity": 1
+        },
+        "4": {
+          "total": 414,
+          "reserve_10000": 6,
+          "real_liquidity": 2
+        },
+        "5": {
+          "total": 523,
+          "reserve_10000": 13,
+          "real_liquidity": 2
+        },
+        "6": {
+          "total": 258,
+          "reserve_10000": 9,
+          "real_liquidity": 0
+        },
+        "7": {
+          "total": 44,
+          "reserve_10000": 5,
+          "real_liquidity": 1
+        },
+        "14": {
+          "total": 17,
+          "reserve_10000": 3,
+          "real_liquidity": 0
+        },
+        "30": {
+          "total": 4,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        }
+      },
+      "top_survivors_7d": [
+        {
+          "name": "ROOKIE / SOL",
+          "pool": "BZaSYUm1VsQJpYrBhyzoUowhZUTfPZeVa2hZ1EAPVUje",
+          "reserve_usd": 4175.559,
+          "volume_h24_usd": 2142.816621355,
+          "created_at": "2026-12-05T17:37:57Z",
+          "token": "rooKvEfPxbWSEdVrMdBsfS55P7q1ajvWSuBxLnS6Yki"
+        }
+      ]
+    },
+    {
+      "id": "meteora-dbc",
+      "name": "Meteora DBC",
+      "cohorts": {
+        "0": {
+          "total": 1872,
+          "reserve_10000": 39,
+          "real_liquidity": 261
+        },
+        "1": {
+          "total": 1766,
+          "reserve_10000": 23,
+          "real_liquidity": 11
+        },
+        "2": {
+          "total": 1874,
+          "reserve_10000": 17,
+          "real_liquidity": 3
+        },
+        "3": {
+          "total": 1807,
+          "reserve_10000": 33,
+          "real_liquidity": 4
+        },
+        "4": {
+          "total": 1825,
+          "reserve_10000": 63,
+          "real_liquidity": 1
+        },
+        "5": {
+          "total": 1979,
+          "reserve_10000": 53,
+          "real_liquidity": 2
+        },
+        "6": {
+          "total": 1776,
+          "reserve_10000": 48,
+          "real_liquidity": 3
+        },
+        "7": {
+          "total": 72,
+          "reserve_10000": 3,
+          "real_liquidity": 0
+        },
+        "14": {
+          "total": 3,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "30": {
+          "total": 2,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        }
+      },
+      "top_survivors_7d": []
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot",
+      "cohorts": {
+        "0": {
+          "total": 21,
+          "reserve_10000": 0,
+          "real_liquidity": 6
+        },
+        "1": {
+          "total": 17,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "2": {
+          "total": 14,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "3": {
+          "total": 11,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "4": {
+          "total": 7,
+          "reserve_10000": 0,
+          "real_liquidity": 1
+        },
+        "5": {
+          "total": 14,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "6": {
+          "total": 5,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "7": {
+          "total": 11,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "14": {
+          "total": 3,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "30": {
+          "total": 1,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        }
+      },
+      "top_survivors_7d": []
+    },
+    {
+      "id": "moonit",
+      "name": "Moonit",
+      "cohorts": {
+        "0": {
+          "total": 9,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "1": {
+          "total": 100,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "2": {
+          "total": 69,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "3": {
+          "total": 7,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "4": {
+          "total": 7,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "5": {
+          "total": 4,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "6": {
+          "total": 6,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "7": {
+          "total": 5,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "14": {
+          "total": 0,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        },
+        "30": {
+          "total": 0,
+          "reserve_10000": 0,
+          "real_liquidity": 0
+        }
+      },
+      "top_survivors_7d": []
+    }
+  ],
+  "api_calls": 918
+}

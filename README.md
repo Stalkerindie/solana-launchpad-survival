@@ -1,18 +1,22 @@
 # Solana Launchpad Survival
 
-**Of the tokens born on a Solana launchpad, how many still have real
-liquidity a week — or a month — later?**
+**Of the pools born on a Solana launchpad, how many still pass an
+activity-based real-liquidity test days later?**
 
 A live dashboard + reproducible data pipeline built for the CoinGecko
 Long Tail hackathon (Analytics, Data & Media track), 13–15 Dec 2026.
 New project, built from scratch during the hackathon window.
 
-**Headline numbers (snapshot 15 Dec 2026, 922 API calls):** Pump.fun
-saw 46,684 pools born in the last day; of the cohort born a day
-earlier, 692 of 43,501 (1.59%) still had real liquidity, and at six
-days only 44 of 42,711 (0.103%). Raydium LaunchLab held up best at
-one day (15 of 724, 2.07%), then Meteora DBC (11 of 1,581, 0.70%);
-LetsBonk.fun and Moonit had no one-day real-liquidity survivors.
+**Headline numbers (fresh snapshot 19 Dec 2026 12:12 UTC, 969 API
+calls):** Pump.fun saw 48,073 pools born in the last day; of the
+cohort born a day earlier, 839 of 54,940 (1.53%) still passed the
+real-liquidity test, and at six days only 39 of 46,255 (0.084%).
+Raydium LaunchLab held up best at one day (22 of 685, 3.21%), then
+Meteora DBC (12 of 2,243, 0.53%). The original hackathon snapshot
+(15 Dec 2026, 922 API calls) told the same story: 46,684 born,
+692 of 43,501 (1.59%) at one day, 44 of 42,711 (0.103%) at six.
+Machine-readable data: `data/cohorts.json` (19 Dec, current) with
+earlier snapshots preserved alongside it.
 
 ## What it shows
 - Survival curves (ages 0–7, 14, 30 days, log scale) per launchpad:
@@ -22,7 +26,7 @@ LetsBonk.fun and Moonit had no one-day real-liquidity survivors.
   (our definition, not a CoinGecko field — see METHODOLOGY.md).
   Activity filters are essential: bonding curves keep four-figure
   virtual reserves long after trading stops.
-- **The retention cliff:** the index prunes dead pools after ~a week,
+- **The retention cliff:** indexed cohort counts fall off a retention-shaped cliff after ~a week (inferred pruning of inactive pools),
   so exact survival rates exist for ages 0–6 days; at 7/14/30 days
   survivor counts are exact and rates are estimated against recent
   birth volume, drawn hollow and labelled. The cliff itself is charted.

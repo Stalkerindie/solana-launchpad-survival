@@ -26,7 +26,7 @@ field. The activity filters are essential: bonding-curve pools keep
 a four-figure *virtual* reserve long after trading stops (on
 13 Dec 2026, 27,764 of 45,851 Pump.fun pools in the 1-day cohort had
 reserve ≥ $1,000, but only 807 also traded in the last 24h), so a
-reserve-only threshold would overstate survival ~30×.
+reserve-only threshold would overstate survival ~34× (27,764 ÷ 807).
 
 ## The retention cliff (key correction)
 The index does **not** retain dead pools indefinitely. Pump.fun
